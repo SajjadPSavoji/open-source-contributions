@@ -1,0 +1,452 @@
+[
+  {
+    "repo": "addyosmani/agent-skills",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "description": "Production-grade engineering skills for AI coding agents.",
+    "stars": 120769,
+    "forks": 12563,
+    "first_merged": "2026-11-18T20:04:52Z",
+    "prs": [
+      {
+        "number": 797,
+        "title": "fix: save capability map and module specs under spec/",
+        "url": "https://github.com/addyosmani/agent-skills/pull/797",
+        "merged_at": "2026-11-18T20:04:52Z"
+      }
+    ]
+  },
+  {
+    "repo": "cheaper-inference/OmniRoute",
+    "url": "https://github.com/cheaper-inference/OmniRoute",
+    "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
+    "stars": 90742,
+    "forks": 14141,
+    "first_merged": "2026-11-11T14:31:12Z",
+    "prs": [
+      {
+        "number": 19227,
+        "title": "fix(strict-zero-cost): read xKiro daily free-token quota",
+        "url": "https://github.com/cheaper-inference/OmniRoute/pull/19227",
+        "merged_at": "2026-11-11T14:31:12Z"
+      }
+    ]
+  },
+  {
+    "repo": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "stars": 80376,
+    "forks": 7492,
+    "first_merged": "2026-11-22T17:08:56Z",
+    "prs": [
+      {
+        "number": 18693,
+        "title": "Studio: treat an audio.cpp subfolder model id as not cached in the HF cache lookup",
+        "url": "https://github.com/unslothai/unsloth/pull/18693",
+        "merged_at": "2026-11-22T17:08:56Z"
+      }
+    ]
+  },
+  {
+    "repo": "roboflow/supervision",
+    "url": "https://github.com/roboflow/supervision",
+    "description": "We write your reusable computer vision tools. \ud83d\udc9c",
+    "stars": 51742,
+    "forks": 4968,
+    "first_merged": "2026-11-25T10:46:02Z",
+    "prs": [
+      {
+        "number": 3023,
+        "title": "fix(detection): make `with_soft_nms` decay oriented boxes by their rotated bodies",
+        "url": "https://github.com/roboflow/supervision/pull/3023",
+        "merged_at": "2026-11-25T10:46:02Z"
+      },
+      {
+        "number": 2886,
+        "title": "refine(detection): count dense mask overlaps on bit-packed masks",
+        "url": "https://github.com/roboflow/supervision/pull/2886",
+        "merged_at": "2026-11-26T11:38:25Z"
+      }
+    ]
+  },
+  {
+    "repo": "nesquena/hermes-webui",
+    "url": "https://github.com/nesquena/hermes-webui",
+    "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
+    "stars": 19654,
+    "forks": 2871,
+    "first_merged": "2026-11-15T07:45:27Z",
+    "prs": [
+      {
+        "number": 8979,
+        "title": "fix: parse /goal contract lines and refuse /goal gate",
+        "url": "https://github.com/nesquena/hermes-webui/pull/8979",
+        "merged_at": "2026-11-15T07:45:27Z"
+      }
+    ]
+  },
+  {
+    "repo": "The-PR-Agent/pr-agent",
+    "url": "https://github.com/The-PR-Agent/pr-agent",
+    "description": "\ud83d\ude80 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
+    "stars": 16724,
+    "forks": 2258,
+    "first_merged": "2026-11-24T10:55:23Z",
+    "prs": [
+      {
+        "number": 5084,
+        "title": "feat(config): add host-only custom_comment_footer for command results",
+        "url": "https://github.com/The-PR-Agent/pr-agent/pull/5084",
+        "merged_at": "2026-11-24T10:55:23Z"
+      }
+    ]
+  },
+  {
+    "repo": "akitaonrails/ai-memory",
+    "url": "https://github.com/akitaonrails/ai-memory",
+    "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+    "stars": 16516,
+    "forks": 1265,
+    "first_merged": "2026-11-07T19:50:44Z",
+    "prs": [
+      {
+        "number": 2046,
+        "title": "fix(cli): skip live usage extraction on Claude Code subagent events",
+        "url": "https://github.com/akitaonrails/ai-memory/pull/2046",
+        "merged_at": "2026-11-07T19:50:44Z"
+      }
+    ]
+  },
+  {
+    "repo": "wkentaro/labelme",
+    "url": "https://github.com/wkentaro/labelme",
+    "description": "Image annotation with Python. Supports polygon, rectangle, circle, line, point, and AI-assisted annotation.",
+    "stars": 16348,
+    "forks": 3740,
+    "first_merged": "2026-11-26T09:37:23Z",
+    "prs": [
+      {
+        "number": 3137,
+        "title": "fix: drop what the AI worker reports after shutdown",
+        "url": "https://github.com/wkentaro/labelme/pull/3137",
+        "merged_at": "2026-11-26T09:37:23Z"
+      }
+    ]
+  },
+  {
+    "repo": "Physical-Intelligence/openpi",
+    "url": "https://github.com/Physical-Intelligence/openpi",
+    "description": "",
+    "stars": 14787,
+    "forks": 2669,
+    "first_merged": "2025-08-09T01:19:14Z",
+    "prs": [
+      {
+        "number": 555,
+        "title": "gemma_300m_lora variant is missing in Variant",
+        "url": "https://github.com/Physical-Intelligence/openpi/pull/555",
+        "merged_at": "2025-08-09T01:19:14Z"
+      }
+    ]
+  },
+  {
+    "repo": "huggingface/speech-to-speech",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "description": "Build voice agents with open-source models",
+    "stars": 13805,
+    "forks": 1714,
+    "first_merged": "2026-11-25T09:19:25Z",
+    "prs": [
+      {
+        "number": 812,
+        "title": "fix: recover from image rejection on text-only backends",
+        "url": "https://github.com/huggingface/speech-to-speech/pull/812",
+        "merged_at": "2026-11-25T09:19:25Z"
+      }
+    ]
+  },
+  {
+    "repo": "CVHub520/X-AnyLabeling",
+    "url": "https://github.com/CVHub520/X-AnyLabeling",
+    "description": "X-AnyLabeling: A lightweight, efficient, and unified cross-platform desktop application for annotating text, image, video, point cloud and multimodal data, combining versatile built-in tools with state-of-the-art AI models and flexible multi-format export.",
+    "stars": 11047,
+    "forks": 1226,
+    "first_merged": "2026-11-26T14:49:14Z",
+    "prs": [
+      {
+        "number": 1510,
+        "title": "\ud83d\udc1b fix(training): accept list and .txt splits in dataset YAML validation",
+        "url": "https://github.com/CVHub520/X-AnyLabeling/pull/1510",
+        "merged_at": "2026-11-26T14:49:14Z"
+      }
+    ]
+  },
+  {
+    "repo": "MakazhanAlpamys/Soup",
+    "url": "https://github.com/MakazhanAlpamys/Soup",
+    "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+    "stars": 10829,
+    "forks": 1800,
+    "first_merged": "2026-11-14T09:33:45Z",
+    "prs": [
+      {
+        "number": 2513,
+        "title": "fix(eval): reject calibrated judge reports with zero pairs (#2496)",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/2513",
+        "merged_at": "2026-11-14T09:33:45Z"
+      },
+      {
+        "number": 3382,
+        "title": "fix(prefix-tree): reject nonfinite logits in verify_prefix_tree_model",
+        "url": "https://github.com/MakazhanAlpamys/Soup/pull/3382",
+        "merged_at": "2026-11-27T13:11:38Z"
+      }
+    ]
+  },
+  {
+    "repo": "roboflow/rf-detr",
+    "url": "https://github.com/roboflow/rf-detr",
+    "description": "RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO, designed for fine-tuning. [ICLR 2026]",
+    "stars": 10186,
+    "forks": 1288,
+    "first_merged": "2026-11-24T13:54:01Z",
+    "prs": [
+      {
+        "number": 1726,
+        "title": "feat(predict): opt-in sub-patch shift test-time augmentation (`shift_tta`)",
+        "url": "https://github.com/roboflow/rf-detr/pull/1726",
+        "merged_at": "2026-11-24T13:54:01Z"
+      }
+    ]
+  },
+  {
+    "repo": "mikel-brostrom/boxmot",
+    "url": "https://github.com/mikel-brostrom/boxmot",
+    "description": "BoxMOT: Pluggable multi-object tracking in Python and C++ for axis-aligned and oriented boxes, now with Helm deployment for continuous camera tracking on Kubernetes.",
+    "stars": 8331,
+    "forks": 1912,
+    "first_merged": "2023-02-15T19:10:58Z",
+    "prs": [
+      {
+        "number": 740,
+        "title": "Remove un controlled bounding box printing",
+        "url": "https://github.com/mikel-brostrom/boxmot/pull/740",
+        "merged_at": "2023-02-15T19:10:58Z"
+      }
+    ]
+  },
+  {
+    "repo": "xerrors/Yuxi",
+    "url": "https://github.com/xerrors/Yuxi",
+    "description": "\u53ef\u79c1\u6709\u90e8\u7f72\u7684\u591a\u79df\u6237\u4f01\u4e1a\u667a\u80fd\u4f53\u57fa\u5ea7\uff1a\u7edf\u4e00 RAG\u3001\u77e5\u8bc6\u56fe\u8c31\u3001\u591a\u667a\u80fd\u4f53\u3001MCP/Skills\u3001\u6c99\u76d2\u4e0e\u6743\u9650\u7ba1\u7406\u3002Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
+    "stars": 7752,
+    "forks": 1292,
+    "first_merged": "2026-11-19T02:10:56Z",
+    "prs": [
+      {
+        "number": 1164,
+        "title": "fix(knowledge): \u8bc4\u4f30\u6bd4\u8f83\u5ffd\u7565 chunk_id \u4ee3\u6b21\u540e\u7f00\u5e76\u63d0\u793a\u5931\u6548\u53c2\u8003\u5757",
+        "url": "https://github.com/xerrors/Yuxi/pull/1164",
+        "merged_at": "2026-11-19T02:10:56Z"
+      }
+    ]
+  },
+  {
+    "repo": "di-sukharev/opencommit",
+    "url": "https://github.com/di-sukharev/opencommit",
+    "description": "top #1 and most feature rich GPT wrapper for git \u2014 generate commit messages with an LLM in 1 sec \u2014 works with Claude, GPT and every other provider, supports local Ollama models too",
+    "stars": 7554,
+    "forks": 455,
+    "first_merged": "2026-11-21T16:55:37Z",
+    "prs": [
+      {
+        "number": 600,
+        "title": "fix(hook): run prepare-commit-msg without node in PATH",
+        "url": "https://github.com/di-sukharev/opencommit/pull/600",
+        "merged_at": "2026-11-21T16:55:37Z"
+      }
+    ]
+  },
+  {
+    "repo": "lance-format/lance",
+    "url": "https://github.com/lance-format/lance",
+    "description": "Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming..",
+    "stars": 7396,
+    "forks": 964,
+    "first_merged": "2026-11-19T15:19:27Z",
+    "prs": [
+      {
+        "number": 11125,
+        "title": "test(index): replace IVF split memory test with component tests",
+        "url": "https://github.com/lance-format/lance/pull/11125",
+        "merged_at": "2026-11-19T15:19:27Z"
+      }
+    ]
+  },
+  {
+    "repo": "adbar/trafilatura",
+    "url": "https://github.com/adbar/trafilatura",
+    "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
+    "stars": 7233,
+    "forks": 522,
+    "first_merged": "2026-11-09T16:49:57Z",
+    "prs": [
+      {
+        "number": 1091,
+        "title": "feat: pass the detected language along in the metadata",
+        "url": "https://github.com/adbar/trafilatura/pull/1091",
+        "merged_at": "2026-11-09T16:49:57Z"
+      }
+    ]
+  },
+  {
+    "repo": "EverMind-AI/Raven",
+    "url": "https://github.com/EverMind-AI/Raven",
+    "description": "The Harness of Harnesses \u2022 Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
+    "stars": 6342,
+    "forks": 283,
+    "first_merged": "2026-11-06T01:28:19Z",
+    "prs": [
+      {
+        "number": 1185,
+        "title": "fix(ui-web): add a download link to delivered files in the tile, shelf, and viewer header",
+        "url": "https://github.com/EverMind-AI/Raven/pull/1185",
+        "merged_at": "2026-11-06T01:28:19Z"
+      }
+    ]
+  },
+  {
+    "repo": "Giskard-AI/giskard-oss",
+    "url": "https://github.com/Giskard-AI/giskard-oss",
+    "description": "\ud83d\udc22 Open-Source Evaluation & Testing library for LLM Agents",
+    "stars": 5974,
+    "forks": 581,
+    "first_merged": "2026-11-26T04:16:26Z",
+    "prs": [
+      {
+        "number": 2991,
+        "title": "fix(agents): render structured-output schema as JSON, not a Python dict",
+        "url": "https://github.com/Giskard-AI/giskard-oss/pull/2991",
+        "merged_at": "2026-11-26T04:16:26Z"
+      }
+    ]
+  },
+  {
+    "repo": "andrewekhalel/MLQuestions",
+    "url": "https://github.com/andrewekhalel/MLQuestions",
+    "description": "Machine Learning and Computer Vision Engineer - Technical Interview Questions",
+    "stars": 4977,
+    "forks": 799,
+    "first_merged": "2023-06-17T14:44:00Z",
+    "prs": [
+      {
+        "number": 9,
+        "title": "Added Answers to a couple of questions",
+        "url": "https://github.com/andrewekhalel/MLQuestions/pull/9",
+        "merged_at": "2023-06-17T14:44:00Z"
+      }
+    ]
+  },
+  {
+    "repo": "EvolvingLMMs-Lab/lmms-eval",
+    "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
+    "description": "One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks",
+    "stars": 4513,
+    "forks": 710,
+    "first_merged": "2026-11-10T14:44:58Z",
+    "prs": [
+      {
+        "number": 1645,
+        "title": "fix: weight size-weighted groups by each metric's own sample count",
+        "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1645",
+        "merged_at": "2026-11-10T14:44:58Z"
+      }
+    ]
+  },
+  {
+    "repo": "NVlabs/FoundationPose",
+    "url": "https://github.com/NVlabs/FoundationPose",
+    "description": "[CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
+    "stars": 3719,
+    "forks": 569,
+    "first_merged": "2025-02-04T23:32:53Z",
+    "prs": [
+      {
+        "number": 296,
+        "title": "add glvcam_to_cvcam",
+        "url": "https://github.com/NVlabs/FoundationPose/pull/296",
+        "merged_at": "2025-02-04T23:32:53Z"
+      }
+    ]
+  },
+  {
+    "repo": "mani-skill/ManiSkill",
+    "url": "https://github.com/mani-skill/ManiSkill",
+    "description": "Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark",
+    "stars": 3553,
+    "forks": 574,
+    "first_merged": "2025-03-11T19:39:54Z",
+    "prs": [
+      {
+        "number": 924,
+        "title": "fix gpu sim demo, mem type is None",
+        "url": "https://github.com/mani-skill/ManiSkill/pull/924",
+        "merged_at": "2025-03-11T19:39:54Z"
+      }
+    ]
+  },
+  {
+    "repo": "knightnemo/Awesome-World-Models",
+    "url": "https://github.com/knightnemo/Awesome-World-Models",
+    "description": "A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource for Researchers, Practitioners, and Enthusiasts Interested in World Modeling.",
+    "stars": 3548,
+    "forks": 178,
+    "first_merged": "2025-12-12T07:45:34Z",
+    "prs": [
+      {
+        "number": 11,
+        "title": "Enhance AdaWorld entry with GitHub link",
+        "url": "https://github.com/knightnemo/Awesome-World-Models/pull/11",
+        "merged_at": "2025-12-12T07:45:34Z"
+      },
+      {
+        "number": 14,
+        "title": "Adding links to websites/code",
+        "url": "https://github.com/knightnemo/Awesome-World-Models/pull/14",
+        "merged_at": "2025-12-18T17:19:39Z"
+      }
+    ]
+  },
+  {
+    "repo": "thodan/bop_toolkit",
+    "url": "https://github.com/thodan/bop_toolkit",
+    "description": "Toolkit for the BOP benchmark, including evaluation scripts and utilities for 6D object pose estimation and related tasks",
+    "stars": 539,
+    "forks": 159,
+    "first_merged": "2025-01-29T16:10:18Z",
+    "prs": [
+      {
+        "number": 170,
+        "title": "fix semantic errors in  create_pose_results_file_from_gt.py",
+        "url": "https://github.com/thodan/bop_toolkit/pull/170",
+        "merged_at": "2025-01-29T16:10:18Z"
+      }
+    ]
+  },
+  {
+    "repo": "NVlabs/RVT",
+    "url": "https://github.com/NVlabs/RVT",
+    "description": "Official Code for RVT-2 and RVT",
+    "stars": 408,
+    "forks": 61,
+    "first_merged": "2025-02-14T11:19:36Z",
+    "prs": [
+      {
+        "number": 80,
+        "title": "update the official PerAct model. Prev path is invalid now",
+        "url": "https://github.com/NVlabs/RVT/pull/80",
+        "merged_at": "2025-02-14T11:19:36Z"
+      }
+    ]
+  }
+]
