@@ -3,7 +3,7 @@
     "repo": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 120769,
+    "stars": 120771,
     "forks": 12563,
     "first_merged": "2026-11-18T20:04:52Z",
     "prs": [
@@ -19,8 +19,8 @@
     "repo": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
-    "stars": 90742,
-    "forks": 14141,
+    "stars": 90743,
+    "forks": 14142,
     "first_merged": "2026-11-11T14:31:12Z",
     "prs": [
       {
@@ -303,7 +303,7 @@
     "repo": "EverMind-AI/Raven",
     "url": "https://github.com/EverMind-AI/Raven",
     "description": "The Harness of Harnesses \u2022 Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
-    "stars": 6342,
+    "stars": 6343,
     "forks": 283,
     "first_merged": "2026-11-06T01:28:19Z",
     "prs": [
