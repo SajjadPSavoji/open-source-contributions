@@ -3,7 +3,7 @@
     "repo": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 122000,
+    "stars": 122012,
     "forks": 12696,
     "first_merged": "2026-11-18T20:04:52Z",
     "prs": [
@@ -19,8 +19,8 @@
     "repo": "thedotmack/claude-mem",
     "url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "stars": 121325,
-    "forks": 10563,
+    "stars": 121329,
+    "forks": 10565,
     "first_merged": "2026-11-30T21:50:55Z",
     "prs": [
       {
@@ -35,8 +35,8 @@
     "repo": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
-    "stars": 91780,
-    "forks": 14386,
+    "stars": 91782,
+    "forks": 14387,
     "first_merged": "2026-11-11T14:31:12Z",
     "prs": [
       {
@@ -52,7 +52,7 @@
     "url": "https://github.com/unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "stars": 80641,
-    "forks": 7552,
+    "forks": 7553,
     "first_merged": "2026-11-22T17:08:56Z",
     "prs": [
       {
@@ -89,7 +89,7 @@
     "repo": "wshobson/agents",
     "url": "https://github.com/wshobson/agents",
     "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-    "stars": 43143,
+    "stars": 43145,
     "forks": 4576,
     "first_merged": "2026-12-02T14:58:46Z",
     "prs": [
@@ -105,8 +105,8 @@
     "repo": "nesquena/hermes-webui",
     "url": "https://github.com/nesquena/hermes-webui",
     "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
-    "stars": 19706,
-    "forks": 2880,
+    "stars": 19707,
+    "forks": 2881,
     "first_merged": "2026-11-15T07:45:27Z",
     "prs": [
       {
@@ -121,7 +121,7 @@
     "repo": "The-PR-Agent/pr-agent",
     "url": "https://github.com/The-PR-Agent/pr-agent",
     "description": "\ud83d\ude80 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
-    "stars": 16821,
+    "stars": 16822,
     "forks": 2274,
     "first_merged": "2026-11-24T10:55:23Z",
     "prs": [
@@ -137,7 +137,7 @@
     "repo": "akitaonrails/ai-memory",
     "url": "https://github.com/akitaonrails/ai-memory",
     "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
-    "stars": 16706,
+    "stars": 16707,
     "forks": 1289,
     "first_merged": "2026-11-07T19:50:44Z",
     "prs": [
@@ -201,7 +201,7 @@
     "repo": "huggingface/speech-to-speech",
     "url": "https://github.com/huggingface/speech-to-speech",
     "description": "Build voice agents with open-source models",
-    "stars": 13913,
+    "stars": 13914,
     "forks": 1736,
     "first_merged": "2026-11-25T09:19:25Z",
     "prs": [
@@ -214,26 +214,10 @@
     ]
   },
   {
-    "repo": "CVHub520/X-AnyLabeling",
-    "url": "https://github.com/CVHub520/X-AnyLabeling",
-    "description": "X-AnyLabeling: A lightweight, efficient, and unified cross-platform desktop application for annotating text, image, video, point cloud and multimodal data, combining versatile built-in tools with state-of-the-art AI models and flexible multi-format export.",
-    "stars": 11086,
-    "forks": 1232,
-    "first_merged": "2026-11-26T14:49:14Z",
-    "prs": [
-      {
-        "number": 1510,
-        "title": "\ud83d\udc1b fix(training): accept list and .txt splits in dataset YAML validation",
-        "url": "https://github.com/CVHub520/X-AnyLabeling/pull/1510",
-        "merged_at": "2026-11-26T14:49:14Z"
-      }
-    ]
-  },
-  {
     "repo": "MakazhanAlpamys/Soup",
     "url": "https://github.com/MakazhanAlpamys/Soup",
     "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-    "stars": 11014,
+    "stars": 11016,
     "forks": 1826,
     "first_merged": "2026-11-14T09:33:45Z",
     "prs": [
@@ -351,7 +335,7 @@
     "repo": "EverMind-AI/Raven",
     "url": "https://github.com/EverMind-AI/Raven",
     "description": "The Harness of Harnesses \u2022 Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
-    "stars": 6394,
+    "stars": 6395,
     "forks": 286,
     "first_merged": "2026-11-06T01:28:19Z",
     "prs": [
