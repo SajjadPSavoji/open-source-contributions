@@ -3,8 +3,8 @@
     "repo": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 122254,
-    "forks": 12721,
+    "stars": 122520,
+    "forks": 12748,
     "first_merged": "2026-11-18T20:04:52Z",
     "prs": [
       {
@@ -19,8 +19,8 @@
     "repo": "thedotmack/claude-mem",
     "url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "stars": 121456,
-    "forks": 10586,
+    "stars": 121674,
+    "forks": 10600,
     "first_merged": "2026-11-30T21:50:55Z",
     "prs": [
       {
@@ -35,8 +35,8 @@
     "repo": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback, caching and token compression. Works with Claude Code, Codex, Cursor, Cline and Copilot. Created by Diego Souza.",
-    "stars": 91918,
-    "forks": 14429,
+    "stars": 92125,
+    "forks": 14464,
     "first_merged": "2026-11-11T14:31:12Z",
     "prs": [
       {
@@ -50,9 +50,9 @@
   {
     "repo": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
-    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "stars": 80676,
-    "forks": 7558,
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "stars": 80760,
+    "forks": 7568,
     "first_merged": "2026-11-22T17:08:56Z",
     "prs": [
       {
@@ -67,8 +67,8 @@
     "repo": "roboflow/supervision",
     "url": "https://github.com/roboflow/supervision",
     "description": "We write your reusable computer vision tools. \ud83d\udc9c",
-    "stars": 51787,
-    "forks": 4976,
+    "stars": 51791,
+    "forks": 4974,
     "first_merged": "2026-11-25T10:46:02Z",
     "prs": [
       {
@@ -89,8 +89,8 @@
     "repo": "wshobson/agents",
     "url": "https://github.com/wshobson/agents",
     "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-    "stars": 43174,
-    "forks": 4577,
+    "stars": 43204,
+    "forks": 4578,
     "first_merged": "2026-12-02T14:58:46Z",
     "prs": [
       {
@@ -105,8 +105,8 @@
     "repo": "nesquena/hermes-webui",
     "url": "https://github.com/nesquena/hermes-webui",
     "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
-    "stars": 19715,
-    "forks": 2881,
+    "stars": 19724,
+    "forks": 2880,
     "first_merged": "2026-11-15T07:45:27Z",
     "prs": [
       {
@@ -121,8 +121,8 @@
     "repo": "The-PR-Agent/pr-agent",
     "url": "https://github.com/The-PR-Agent/pr-agent",
     "description": "\ud83d\ude80 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
-    "stars": 16836,
-    "forks": 2272,
+    "stars": 16863,
+    "forks": 2277,
     "first_merged": "2026-11-24T10:55:23Z",
     "prs": [
       {
@@ -137,8 +137,8 @@
     "repo": "akitaonrails/ai-memory",
     "url": "https://github.com/akitaonrails/ai-memory",
     "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
-    "stars": 16726,
-    "forks": 1295,
+    "stars": 16751,
+    "forks": 1300,
     "first_merged": "2026-11-07T19:50:44Z",
     "prs": [
       {
@@ -169,8 +169,8 @@
     "repo": "Physical-Intelligence/openpi",
     "url": "https://github.com/Physical-Intelligence/openpi",
     "description": "",
-    "stars": 14832,
-    "forks": 2679,
+    "stars": 14852,
+    "forks": 2682,
     "first_merged": "2025-08-09T01:19:14Z",
     "prs": [
       {
@@ -185,8 +185,8 @@
     "repo": "fathah/hermes-desktop",
     "url": "https://github.com/fathah/hermes-desktop",
     "description": "Desktop Companion for Hermes Agent",
-    "stars": 14672,
-    "forks": 1641,
+    "stars": 14677,
+    "forks": 1640,
     "first_merged": "2026-11-30T10:17:37Z",
     "prs": [
       {
@@ -201,8 +201,8 @@
     "repo": "huggingface/speech-to-speech",
     "url": "https://github.com/huggingface/speech-to-speech",
     "description": "Build voice agents with open-source models",
-    "stars": 13935,
-    "forks": 1745,
+    "stars": 13951,
+    "forks": 1749,
     "first_merged": "2026-11-25T09:19:25Z",
     "prs": [
       {
@@ -217,8 +217,8 @@
     "repo": "CVHub520/X-AnyLabeling",
     "url": "https://github.com/CVHub520/X-AnyLabeling",
     "description": "X-AnyLabeling: A lightweight, efficient, and unified cross-platform desktop application for annotating text, image, video, point cloud and multimodal data, combining versatile built-in tools with state-of-the-art AI models and flexible multi-format export.",
-    "stars": 11091,
-    "forks": 1232,
+    "stars": 11097,
+    "forks": 1233,
     "first_merged": "2026-11-26T14:49:14Z",
     "prs": [
       {
@@ -233,8 +233,8 @@
     "repo": "MakazhanAlpamys/Soup",
     "url": "https://github.com/MakazhanAlpamys/Soup",
     "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-    "stars": 11030,
-    "forks": 1829,
+    "stars": 11045,
+    "forks": 1834,
     "first_merged": "2026-11-14T09:33:45Z",
     "prs": [
       {
@@ -255,8 +255,8 @@
     "repo": "roboflow/rf-detr",
     "url": "https://github.com/roboflow/rf-detr",
     "description": "RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO, designed for fine-tuning. [ICLR 2026]",
-    "stars": 10218,
-    "forks": 1292,
+    "stars": 10232,
+    "forks": 1294,
     "first_merged": "2026-11-24T13:54:01Z",
     "prs": [
       {
@@ -287,7 +287,7 @@
     "repo": "xerrors/Yuxi",
     "url": "https://github.com/xerrors/Yuxi",
     "description": "\u53ef\u79c1\u6709\u90e8\u7f72\u7684\u591a\u79df\u6237\u4f01\u4e1a\u667a\u80fd\u4f53\u57fa\u5ea7\uff1a\u7edf\u4e00 RAG\u3001\u77e5\u8bc6\u56fe\u8c31\u3001\u591a\u667a\u80fd\u4f53\u3001MCP/Skills\u3001\u6c99\u76d2\u4e0e\u6743\u9650\u7ba1\u7406\u3002Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
-    "stars": 7779,
+    "stars": 7790,
     "forks": 1298,
     "first_merged": "2026-11-19T02:10:56Z",
     "prs": [
@@ -303,7 +303,7 @@
     "repo": "di-sukharev/opencommit",
     "url": "https://github.com/di-sukharev/opencommit",
     "description": "top #1 and most feature rich GPT wrapper for git \u2014 generate commit messages with an LLM in 1 sec \u2014 works with Claude, GPT and every other provider, supports local Ollama models too",
-    "stars": 7554,
+    "stars": 7553,
     "forks": 454,
     "first_merged": "2026-11-21T16:55:37Z",
     "prs": [
@@ -319,8 +319,8 @@
     "repo": "lance-format/lance",
     "url": "https://github.com/lance-format/lance",
     "description": "Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming..",
-    "stars": 7418,
-    "forks": 979,
+    "stars": 7422,
+    "forks": 981,
     "first_merged": "2026-11-19T15:19:27Z",
     "prs": [
       {
@@ -335,7 +335,7 @@
     "repo": "datajuicer/data-juicer",
     "url": "https://github.com/datajuicer/data-juicer",
     "description": "Data processing for and with foundation models!  \ud83c\udf4e \ud83c\udf4b \ud83c\udf3d \u27a1\ufe0f \u27a1\ufe0f\ud83c\udf78 \ud83c\udf79 \ud83c\udf77",
-    "stars": 7294,
+    "stars": 7301,
     "forks": 473,
     "first_merged": "2026-12-03T08:19:36Z",
     "prs": [
@@ -351,8 +351,8 @@
     "repo": "adbar/trafilatura",
     "url": "https://github.com/adbar/trafilatura",
     "description": "Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML",
-    "stars": 7281,
-    "forks": 531,
+    "stars": 7284,
+    "forks": 534,
     "first_merged": "2026-11-09T16:49:57Z",
     "prs": [
       {
@@ -367,8 +367,8 @@
     "repo": "EverMind-AI/Raven",
     "url": "https://github.com/EverMind-AI/Raven",
     "description": "The Harness of Harnesses \u2022 Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
-    "stars": 6403,
-    "forks": 286,
+    "stars": 6416,
+    "forks": 287,
     "first_merged": "2026-11-06T01:28:19Z",
     "prs": [
       {
@@ -383,8 +383,8 @@
     "repo": "Giskard-AI/giskard-oss",
     "url": "https://github.com/Giskard-AI/giskard-oss",
     "description": "\ud83d\udc22 Open-Source Evaluation & Testing library for LLM Agents",
-    "stars": 5983,
-    "forks": 588,
+    "stars": 5989,
+    "forks": 589,
     "first_merged": "2026-11-26T04:16:26Z",
     "prs": [
       {
@@ -399,7 +399,7 @@
     "repo": "andrewekhalel/MLQuestions",
     "url": "https://github.com/andrewekhalel/MLQuestions",
     "description": "Machine Learning and Computer Vision Engineer - Technical Interview Questions",
-    "stars": 4983,
+    "stars": 4984,
     "forks": 799,
     "first_merged": "2023-06-17T14:44:00Z",
     "prs": [
@@ -415,8 +415,8 @@
     "repo": "EvolvingLMMs-Lab/lmms-eval",
     "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
     "description": "One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks",
-    "stars": 4515,
-    "forks": 713,
+    "stars": 4517,
+    "forks": 715,
     "first_merged": "2026-11-10T14:44:58Z",
     "prs": [
       {
@@ -431,7 +431,7 @@
     "repo": "NVlabs/FoundationPose",
     "url": "https://github.com/NVlabs/FoundationPose",
     "description": "[CVPR 2024 Highlight] FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects",
-    "stars": 3728,
+    "stars": 3731,
     "forks": 568,
     "first_merged": "2025-02-04T23:32:53Z",
     "prs": [
@@ -447,8 +447,8 @@
     "repo": "mani-skill/ManiSkill",
     "url": "https://github.com/mani-skill/ManiSkill",
     "description": "Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark",
-    "stars": 3566,
-    "forks": 577,
+    "stars": 3570,
+    "forks": 576,
     "first_merged": "2025-03-11T19:39:54Z",
     "prs": [
       {
@@ -463,8 +463,8 @@
     "repo": "knightnemo/Awesome-World-Models",
     "url": "https://github.com/knightnemo/Awesome-World-Models",
     "description": "A Curated List of Awesome Works in World Modeling, Aiming to Serve as a One-stop Resource for Researchers, Practitioners, and Enthusiasts Interested in World Modeling.",
-    "stars": 3559,
-    "forks": 178,
+    "stars": 3560,
+    "forks": 179,
     "first_merged": "2025-12-12T07:45:34Z",
     "prs": [
       {
