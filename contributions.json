@@ -3,8 +3,8 @@
     "repo": "addyosmani/agent-skills",
     "url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 124730,
-    "forks": 12999,
+    "stars": 124799,
+    "forks": 13009,
     "first_merged": "2026-11-18T20:04:52Z",
     "prs": [
       {
@@ -19,8 +19,8 @@
     "repo": "thedotmack/claude-mem",
     "url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "stars": 122896,
-    "forks": 10760,
+    "stars": 122943,
+    "forks": 10765,
     "first_merged": "2026-11-30T21:50:55Z",
     "prs": [
       {
@@ -34,9 +34,9 @@
   {
     "repo": "cheaper-inference/OmniRoute",
     "url": "https://github.com/cheaper-inference/OmniRoute",
-    "description": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-    "stars": 94055,
-    "forks": 14935,
+    "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+    "stars": 94129,
+    "forks": 14948,
     "first_merged": "2026-11-11T14:31:12Z",
     "prs": [
       {
@@ -50,9 +50,9 @@
   {
     "repo": "unslothai/unsloth",
     "url": "https://github.com/unslothai/unsloth",
-    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "stars": 83988,
-    "forks": 7927,
+    "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "stars": 84059,
+    "forks": 7925,
     "first_merged": "2026-11-22T17:08:56Z",
     "prs": [
       {
@@ -67,8 +67,8 @@
     "repo": "roboflow/supervision",
     "url": "https://github.com/roboflow/supervision",
     "description": "We write your reusable computer vision tools. \ud83d\udc9c",
-    "stars": 52049,
-    "forks": 5030,
+    "stars": 52050,
+    "forks": 5033,
     "first_merged": "2026-11-25T10:46:02Z",
     "prs": [
       {
@@ -89,8 +89,8 @@
     "repo": "wshobson/agents",
     "url": "https://github.com/wshobson/agents",
     "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-    "stars": 43580,
-    "forks": 4615,
+    "stars": 43590,
+    "forks": 4616,
     "first_merged": "2026-12-02T14:58:46Z",
     "prs": [
       {
@@ -105,8 +105,8 @@
     "repo": "github/awesome-copilot",
     "url": "https://github.com/github/awesome-copilot",
     "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-    "stars": 42121,
-    "forks": 5578,
+    "stars": 42131,
+    "forks": 5581,
     "first_merged": "2026-12-10T23:49:46Z",
     "prs": [
       {
@@ -121,8 +121,8 @@
     "repo": "milind-soni/OpenMausBot",
     "url": "https://github.com/milind-soni/OpenMausBot",
     "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-    "stars": 32326,
-    "forks": 4656,
+    "stars": 32365,
+    "forks": 4663,
     "first_merged": "2026-12-08T16:15:50Z",
     "prs": [
       {
@@ -137,8 +137,8 @@
     "repo": "nesquena/hermes-webui",
     "url": "https://github.com/nesquena/hermes-webui",
     "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
-    "stars": 19836,
-    "forks": 2900,
+    "stars": 19842,
+    "forks": 2903,
     "first_merged": "2026-11-15T07:45:27Z",
     "prs": [
       {
@@ -153,8 +153,8 @@
     "repo": "arc53/DocsGPT",
     "url": "https://github.com/arc53/DocsGPT",
     "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
-    "stars": 18412,
-    "forks": 2293,
+    "stars": 18415,
+    "forks": 2295,
     "first_merged": "2026-12-07T16:06:52Z",
     "prs": [
       {
@@ -169,8 +169,8 @@
     "repo": "backnotprop/plannotator",
     "url": "https://github.com/backnotprop/plannotator",
     "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-    "stars": 17387,
-    "forks": 1415,
+    "stars": 17397,
+    "forks": 1414,
     "first_merged": "2026-12-13T17:18:47Z",
     "prs": [
       {
@@ -185,8 +185,8 @@
     "repo": "The-PR-Agent/pr-agent",
     "url": "https://github.com/The-PR-Agent/pr-agent",
     "description": "\ud83d\ude80 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
-    "stars": 17058,
-    "forks": 2302,
+    "stars": 17065,
+    "forks": 2304,
     "first_merged": "2026-11-24T10:55:23Z",
     "prs": [
       {
@@ -201,8 +201,8 @@
     "repo": "akitaonrails/ai-memory",
     "url": "https://github.com/akitaonrails/ai-memory",
     "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
-    "stars": 17019,
-    "forks": 1339,
+    "stars": 17027,
+    "forks": 1341,
     "first_merged": "2026-11-07T19:50:44Z",
     "prs": [
       {
@@ -239,8 +239,8 @@
     "repo": "Physical-Intelligence/openpi",
     "url": "https://github.com/Physical-Intelligence/openpi",
     "description": "",
-    "stars": 14976,
-    "forks": 2706,
+    "stars": 14989,
+    "forks": 2708,
     "first_merged": "2025-08-09T01:19:14Z",
     "prs": [
       {
@@ -255,8 +255,8 @@
     "repo": "openai/codex-security",
     "url": "https://github.com/openai/codex-security",
     "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
-    "stars": 14725,
-    "forks": 1189,
+    "stars": 14733,
+    "forks": 1194,
     "first_merged": "2026-12-07T09:02:32Z",
     "prs": [
       {
@@ -287,7 +287,7 @@
     "repo": "huggingface/speech-to-speech",
     "url": "https://github.com/huggingface/speech-to-speech",
     "description": "Build voice agents with open-source models",
-    "stars": 13978,
+    "stars": 13980,
     "forks": 1740,
     "first_merged": "2026-11-25T09:19:25Z",
     "prs": [
@@ -303,8 +303,8 @@
     "repo": "openchamber/openchamber",
     "url": "https://github.com/openchamber/openchamber",
     "description": "Agentic Development Environment based on OpenCode AI agent",
-    "stars": 13731,
-    "forks": 1627,
+    "stars": 13744,
+    "forks": 1628,
     "first_merged": "2026-12-09T16:53:51Z",
     "prs": [
       {
@@ -319,7 +319,7 @@
     "repo": "Jeffallan/claude-skills",
     "url": "https://github.com/Jeffallan/claude-skills",
     "description": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
-    "stars": 12700,
+    "stars": 12704,
     "forks": 1268,
     "first_merged": "2026-12-07T03:48:49Z",
     "prs": [
@@ -335,8 +335,8 @@
     "repo": "MakazhanAlpamys/Soup",
     "url": "https://github.com/MakazhanAlpamys/Soup",
     "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-    "stars": 11196,
-    "forks": 1854,
+    "stars": 11199,
+    "forks": 1855,
     "first_merged": "2026-11-14T09:33:45Z",
     "prs": [
       {
@@ -357,7 +357,7 @@
     "repo": "CVHub520/X-AnyLabeling",
     "url": "https://github.com/CVHub520/X-AnyLabeling",
     "description": "X-AnyLabeling: A lightweight, efficient, and unified cross-platform desktop application for annotating text, image, video, point cloud and multimodal data, combining versatile built-in tools with state-of-the-art AI models and flexible multi-format export.",
-    "stars": 11155,
+    "stars": 11158,
     "forks": 1241,
     "first_merged": "2026-11-26T14:49:14Z",
     "prs": [
@@ -373,8 +373,8 @@
     "repo": "roboflow/rf-detr",
     "url": "https://github.com/roboflow/rf-detr",
     "description": "RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO, designed for fine-tuning. [ICLR 2026]",
-    "stars": 10326,
-    "forks": 1296,
+    "stars": 10329,
+    "forks": 1297,
     "first_merged": "2026-11-24T13:54:01Z",
     "prs": [
       {
@@ -389,7 +389,7 @@
     "repo": "mvschwarz/openrig",
     "url": "https://github.com/mvschwarz/openrig",
     "description": "Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.",
-    "stars": 9093,
+    "stars": 9095,
     "forks": 801,
     "first_merged": "2026-12-08T05:11:31Z",
     "prs": [
@@ -406,7 +406,7 @@
     "url": "https://github.com/mikel-brostrom/boxmot",
     "description": "BoxMOT: Pluggable multi-object tracking in Python and C++ for axis-aligned and oriented boxes, now with Helm deployment for continuous camera tracking on Kubernetes.",
     "stars": 8344,
-    "forks": 1913,
+    "forks": 1912,
     "first_merged": "2023-02-15T19:10:58Z",
     "prs": [
       {
@@ -421,8 +421,8 @@
     "repo": "xerrors/Yuxi",
     "url": "https://github.com/xerrors/Yuxi",
     "description": "\u53ef\u79c1\u6709\u90e8\u7f72\u7684\u591a\u79df\u6237\u4f01\u4e1a\u667a\u80fd\u4f53\u57fa\u5ea7\uff1a\u7edf\u4e00 RAG\u3001\u77e5\u8bc6\u56fe\u8c31\u3001\u591a\u667a\u80fd\u4f53\u3001MCP/Skills\u3001\u6c99\u76d2\u4e0e\u6743\u9650\u7ba1\u7406\u3002Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
-    "stars": 7841,
-    "forks": 1312,
+    "stars": 7842,
+    "forks": 1313,
     "first_merged": "2026-11-19T02:10:56Z",
     "prs": [
       {
@@ -444,7 +444,7 @@
     "url": "https://github.com/di-sukharev/opencommit",
     "description": "top #1 and most feature rich GPT wrapper for git \u2014 generate commit messages with an LLM in 1 sec \u2014 works with Claude, GPT and every other provider, supports local Ollama models too",
     "stars": 7557,
-    "forks": 457,
+    "forks": 458,
     "first_merged": "2026-11-21T16:55:37Z",
     "prs": [
       {
@@ -459,8 +459,8 @@
     "repo": "lance-format/lance",
     "url": "https://github.com/lance-format/lance",
     "description": "Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming..",
-    "stars": 7453,
-    "forks": 1001,
+    "stars": 7454,
+    "forks": 1002,
     "first_merged": "2026-11-19T15:19:27Z",
     "prs": [
       {
@@ -475,8 +475,8 @@
     "repo": "vladmandic/sdnext",
     "url": "https://github.com/vladmandic/sdnext",
     "description": "SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing",
-    "stars": 7397,
-    "forks": 587,
+    "stars": 7396,
+    "forks": 589,
     "first_merged": "2026-12-14T17:23:35Z",
     "prs": [
       {
@@ -507,8 +507,8 @@
     "repo": "datajuicer/data-juicer",
     "url": "https://github.com/datajuicer/data-juicer",
     "description": "Data processing for and with foundation models!  \ud83c\udf4e \ud83c\udf4b \ud83c\udf3d \u27a1\ufe0f \u27a1\ufe0f\ud83c\udf78 \ud83c\udf79 \ud83c\udf77",
-    "stars": 7322,
-    "forks": 479,
+    "stars": 7325,
+    "forks": 480,
     "first_merged": "2026-12-03T08:19:36Z",
     "prs": [
       {
@@ -523,8 +523,8 @@
     "repo": "EverMind-AI/Raven",
     "url": "https://github.com/EverMind-AI/Raven",
     "description": "The Harness of Harnesses \u2022 Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
-    "stars": 6496,
-    "forks": 296,
+    "stars": 6490,
+    "forks": 297,
     "first_merged": "2026-11-06T01:28:19Z",
     "prs": [
       {
@@ -536,11 +536,27 @@
     ]
   },
   {
+    "repo": "gpustack/gpustack",
+    "url": "https://github.com/gpustack/gpustack",
+    "description": "A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances.",
+    "stars": 6232,
+    "forks": 799,
+    "first_merged": "2026-12-15T03:44:16Z",
+    "prs": [
+      {
+        "number": 6859,
+        "title": "fix(policies): read offloaded table sizes from safetensors headers",
+        "url": "https://github.com/gpustack/gpustack/pull/6859",
+        "merged_at": "2026-12-15T03:44:16Z"
+      }
+    ]
+  },
+  {
     "repo": "newton-physics/newton",
     "url": "https://github.com/newton-physics/newton",
     "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
-    "stars": 6138,
-    "forks": 845,
+    "stars": 6144,
+    "forks": 847,
     "first_merged": "2026-12-04T15:10:40Z",
     "prs": [
       {
@@ -572,7 +588,7 @@
     "url": "https://github.com/andrewekhalel/MLQuestions",
     "description": "Machine Learning and Computer Vision Engineer - Technical Interview Questions",
     "stars": 4995,
-    "forks": 800,
+    "forks": 801,
     "first_merged": "2023-06-17T14:44:00Z",
     "prs": [
       {
@@ -587,8 +603,8 @@
     "repo": "EvolvingLMMs-Lab/lmms-eval",
     "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
     "description": "One-for-All Multimodal Evaluation Toolkit Across Text, Image, Video, and Audio Tasks",
-    "stars": 4528,
-    "forks": 741,
+    "stars": 4529,
+    "forks": 742,
     "first_merged": "2026-11-10T14:44:58Z",
     "prs": [
       {
@@ -609,8 +625,8 @@
     "repo": "BehaviorTree/BehaviorTree.CPP",
     "url": "https://github.com/BehaviorTree/BehaviorTree.CPP",
     "description": "Behavior Trees Library in C++. Batteries included.",
-    "stars": 4336,
-    "forks": 882,
+    "stars": 4337,
+    "forks": 884,
     "first_merged": "2026-12-14T04:29:41Z",
     "prs": [
       {
@@ -625,7 +641,7 @@
     "repo": "bytebase/dbhub",
     "url": "https://github.com/bytebase/dbhub",
     "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse.",
-    "stars": 4136,
+    "stars": 4138,
     "forks": 386,
     "first_merged": "2026-12-07T08:18:42Z",
     "prs": [
@@ -641,8 +657,8 @@
     "repo": "xmanrui/dsh-im",
     "url": "https://github.com/xmanrui/dsh-im",
     "description": "\u901a\u8fc7\u626b\u7801\u6216\u673a\u5668\u4eba\u51ed\u636e\u628aIM\u673a\u5668\u4eba\u63a5\u5165DeepSeek Harness\uff08\u652f\u6301\u98de\u4e66\u3001\u5fae\u4fe1\u3001\u9489\u9489\u3001\u4f01\u4e1a\u5fae\u4fe1\u3001QQ\u3001Slack\u3001Telegram\u3001Discord\u548cWhatsApp\uff09\u3002 Connect IM bots to DeepSeek Harness via QR code or credentials (9 channels).",
-    "stars": 4088,
-    "forks": 444,
+    "stars": 4096,
+    "forks": 445,
     "first_merged": "2026-12-06T16:14:40Z",
     "prs": [
       {
@@ -658,7 +674,7 @@
     "url": "https://github.com/agentscope-ai/ReMe",
     "description": "ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.",
     "stars": 3924,
-    "forks": 370,
+    "forks": 371,
     "first_merged": "2026-12-14T03:22:20Z",
     "prs": [
       {
@@ -689,7 +705,7 @@
     "repo": "mani-skill/ManiSkill",
     "url": "https://github.com/mani-skill/ManiSkill",
     "description": "Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark",
-    "stars": 3587,
+    "stars": 3588,
     "forks": 584,
     "first_merged": "2025-03-11T19:39:54Z",
     "prs": [
